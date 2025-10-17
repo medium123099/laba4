@@ -4,7 +4,7 @@ using System.IO;
 
 namespace lab4
 {
-    // ИНТЕРФЕЙСЫ
+    // интерфейсы
     public interface IIdentifiable
     {
         string GetId();
@@ -21,7 +21,7 @@ namespace lab4
         void SaveToFile(string filename);
         void LoadFromFile(string filename);
     }
-    // ДЕЛЕГАТЫ
+    //делегаты
     public delegate void StudentOperation(Student student);
     public delegate bool StudentCondition(Student student);
 
@@ -223,4 +223,5 @@ namespace lab4
             Console.ReadKey();
         }
     }
+
 }
